@@ -1,0 +1,12 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img [ref=e6]
+    - heading "EmailMCP" [level=1] [ref=e8]
+    - paragraph [ref=e9]: AI-powered email responses. Connect your Gmail, review drafts, and send replies in seconds.
+    - button "Connecting..." [disabled] [ref=e27]:
+      - img [ref=e11]
+      - text: Connecting...
+    - paragraph [ref=e16]: We request read and send permissions for your Gmail account.
+  - button "Open Next.js Dev Tools" [ref=e23] [cursor=pointer]:
+    - img [ref=e24]
+  - alert [ref=e17]

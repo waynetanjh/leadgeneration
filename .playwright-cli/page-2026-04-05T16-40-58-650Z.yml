@@ -1,0 +1,10 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img [ref=e6]
+    - heading "EmailMCP" [level=1] [ref=e8]
+    - paragraph [ref=e9]: AI-powered email responses. Connect your Gmail, review drafts, and send replies in seconds.
+    - button "Connect with Gmail" [ref=e10]:
+      - img [ref=e11]
+      - text: Connect with Gmail
+    - paragraph [ref=e16]: We request read and send permissions for your Gmail account.
+  - alert [ref=e17]
